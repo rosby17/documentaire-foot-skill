@@ -11,7 +11,7 @@ Tout se fait sur l'ordinateur de l'utilisateur avec Claude Code : Python, ffmpeg
 
 ## Première utilisation : installer
 
-1. Vérifier que le skill est dans `~/.claude/skills/documentaire-foot/` (sinon, voir LISEZ-MOI.md).
+1. Vérifier que le skill est dans `~/.claude/skills/documentaire-foot/` (sinon, voir README.md).
 2. Lancer `bash ~/.claude/skills/documentaire-foot/scripts/installer.sh`. Il installe ffmpeg si besoin (Homebrew sur Mac) et crée `.venv` avec Pillow, numpy et yt-dlp. Sous Windows : passer par WSL (Ubuntu), puis `sudo apt install ffmpeg python3-venv`.
 3. Dans la suite, `PY=~/.claude/skills/documentaire-foot/.venv/bin/python` et `S=~/.claude/skills/documentaire-foot/scripts`.
 4. Demander à l'utilisateur le dossier de sa chaîne et son nom, puis créer le premier documentaire : `$PY $S/nouveau_doc.py <dossier chaîne> <slug>`. Remplir avec lui `marque.json` (nom, couleur, logo blanc PNG dans `identite/`, QR facultatif, voix). Lui demander de mettre 5 à 10 musiques libres de droits dans `<chaîne>/musique/` (Bibliothèque audio YouTube : calmes, épiques, graves).

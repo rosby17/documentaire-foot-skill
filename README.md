@@ -11,11 +11,12 @@ Ce skill apprend à Claude à faire des documentaires foot pour YouTube dans le 
 
 ## Installation
 
-1. Décompresser le zip dans le dossier des skills de Claude :
-   - Mac / Linux : `~/.claude/skills/` (tu dois obtenir `~/.claude/skills/documentaire-foot/SKILL.md`)
+1. Copier le skill dans le dossier des skills de Claude (tu dois obtenir `~/.claude/skills/documentaire-foot/SKILL.md`) :
    ```bash
-   mkdir -p ~/.claude/skills && unzip documentaire-foot.zip -d ~/.claude/skills/
+   git clone https://github.com/rosby17/documentaire-foot-skill.git ~/.claude/skills/documentaire-foot
    ```
+   Sans git : bouton vert « Code » puis « Download ZIP » sur cette page, décompresser, et renommer le dossier en `documentaire-foot` dans `~/.claude/skills/`.
+   Pour les mises à jour : `git -C ~/.claude/skills/documentaire-foot pull`.
 2. Ouvrir Claude Code dans le dossier où tu veux ranger ta chaîne et écrire :
    « Installe le skill documentaire-foot et prépare ma chaîne <nom> ».
    Claude lance l'installation (ffmpeg, Python, yt-dlp) et crée la fiche de ta marque.
